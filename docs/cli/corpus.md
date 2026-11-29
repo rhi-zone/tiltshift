@@ -20,7 +20,7 @@ tiltshift corpus build [OPTIONS] <FILES>...
 
 | Argument | Description |
 |----------|-------------|
-| `<FILES>...` | Two or more binary files to analyse |
+| `<FILES>...` | Two or more binary files to analyze |
 
 ### Options
 
@@ -151,7 +151,7 @@ PER-FILE DIVERGENCES
 
 ## Signal caching
 
-`corpus` reuses session caches (`.tiltshift.toml` sidecars) from previous `analyze` runs. If a file has already been analysed, extraction is skipped and the cached signals are used. This makes repeated `corpus` runs over large file sets fast.
+`corpus` reuses session caches (`.tiltshift.toml` sidecars) from previous `analyze` runs. If a file has already been analyzed, extraction is skipped and the cached signals are used. This makes repeated `corpus` runs over large file sets fast.
 
 ## See also
 

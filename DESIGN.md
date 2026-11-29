@@ -152,7 +152,7 @@ The discovered grammar is the *output*, not the input. tiltshift must derive WAS
 
 4. **LEB128 operands defer to VarInt.** When the VarInt signal fires in the same region, BytecodeStream notes it as an encoding hint (operands may be LEB128-encoded) and adjusts operand-width estimation accordingly. It does not re-implement LEB128 decoding.
 
-5. **Grammar files are persistence, not truth.** `data/opcodes/<format>.toml` serialises a human-verified grammar so it can be reused for display and validation. It does not make the discovery algorithm aware of the format — discovery must work from scratch every time.
+5. **Grammar files are persistence, not truth.** `data/opcodes/<format>.toml` serializes a human-verified grammar so it can be reused for display and validation. It does not make the discovery algorithm aware of the format — discovery must work from scratch every time.
 
 ### Why this is tractable
 

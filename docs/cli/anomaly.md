@@ -108,7 +108,7 @@ MISSING SIGNALS  (1 — in all 3 ref(s), absent from target)
 
 ## Signal caching
 
-`anomaly` reuses session caches (`.tiltshift.toml` sidecars) from previous `analyze` or `corpus` runs. If a file has already been analysed, extraction is skipped and the cached signals are used.
+`anomaly` reuses session caches (`.tiltshift.toml` sidecars) from previous `analyze` or `corpus` runs. If a file has already been analyzed, extraction is skipped and the cached signals are used.
 
 ## See also
 

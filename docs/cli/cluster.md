@@ -48,7 +48,7 @@ tiltshift cluster --features firmware/*.bin
 
 ## How it works
 
-Each file is characterised by a 10-dimensional feature vector derived from its signals:
+Each file is characterized by a 10-dimensional feature vector derived from its signals:
 
 - Entropy (mean and variance across blocks)
 - Compression ratio
@@ -56,7 +56,7 @@ Each file is characterised by a 10-dimensional feature vector derived from its s
 - Ngram distribution class
 - Presence and density of: magic bytes, strings, length-prefixed blobs, chunk sequences, TLV records
 
-HDBSCAN then finds dense regions in this feature space. Files near the same region are grouped into a cluster; sparse outliers are labelled as noise (`-1`).
+HDBSCAN then finds dense regions in this feature space. Files near the same region are grouped into a cluster; sparse outliers are labeled as noise (`-1`).
 
 ## Output
 

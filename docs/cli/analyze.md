@@ -67,7 +67,7 @@ LAYOUT  (4096 bytes, 3 known, 2 unknown)
   0x000800–0x000fff  KNOWN    Chunk-structured container — generic (3 chunks) (78%)
 ```
 
-**KNOWN** spans are byte ranges covered by a hypothesis. Overlapping hypotheses are resolved in favour of the higher-confidence one at the earlier offset. File-wide hypotheses (statistical characterisation of the entire file) are excluded from the layout — they would cover everything and make the map useless.
+**KNOWN** spans are byte ranges covered by a hypothesis. Overlapping hypotheses are resolved in favor of the higher-confidence one at the earlier offset. File-wide hypotheses (statistical characterization of the entire file) are excluded from the layout — they would cover everything and make the map useless.
 
 **UNKNOWN** spans are gaps the current analysis cannot yet explain. Beneath each unknown span, **constraint annotations** show what the surrounding structure implies about it:
 
@@ -107,7 +107,7 @@ indented beneath the KNOWN line:
 
 Use `--depth 0` to disable descent and restore the flat layout view.
 Use `--depth 2` (or higher) to recurse further. For targeted exploration of a
-known region, [`tiltshift descend`](/cli/descend) offers the same behaviour as
+known region, [`tiltshift descend`](/cli/descend) offers the same behavior as
 a standalone command.
 
 ### Signal sections
